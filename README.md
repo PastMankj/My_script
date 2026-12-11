@@ -1,1 +1,1 @@
-Anti AFK for Roblox
+All script above for Roblox Platform
